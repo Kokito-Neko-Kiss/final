@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css?family=Lexend:wght@100..900&display=swap");
+
+:root {
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --primary: #1e3a8a;
+    --primary-hover: #172554;
+    --accent: #b45309;
+    --border-color: #e2e8f0;
+    --mainFont: "Lexend", sans-serif;
+}
+
+*, *::after, *::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    font-family: var(--mainFont);
+    font-weight: 300;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+.main {
+    width: 90%;
+    max-width: 75rem;
+    margin: 2.5rem auto;
+}
+
+.main_title {
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: 0.3rem;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-muted);
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.search-section input {
+    width: 100%;
+    max-width: 40rem;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    font-family: var(--mainFont);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    transition: border-color 0.3s;
+}
+
+.search-section input:focus {
+    border-color: var(--primary);
+}
+
+.filters-section {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.filter-btn {
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-color);
+    color: var(--text-muted);
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-family: var(--mainFont);
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.filter-btn.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.law-card {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--accent);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.law-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.08);
+}
+
+.law-tag {
+    align-self: flex-start;
+    background-color: #f1f5f9;
+    color: var(--primary);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.law-card h3 {
+    font-size: 1.2rem;
+    color: var(--text-main);
+}
+
+.law-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.law-plazo {
+    margin-top: auto;
+    font-size: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-color);
+    color: #991b1b;
+    font-weight: 400;
+}
